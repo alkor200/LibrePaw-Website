@@ -249,6 +249,7 @@ p { margin: 0 0 1em; color: var(--text); }
 
 .feature-copy h3 { color: var(--text); }
 .feature-copy p { color: var(--text-secondary); font-size: 0.98rem; max-width: 40ch; margin-bottom: 0; }
+.feature-copy p + p { margin-top: 0.8em; }
 
 /* Hardware */
 

@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>LibrePaw: a native app frontend for Traccar pet tracking</title>
-<meta name="description" content="LibrePaw is a free, open source iOS and Android app built specifically for tracking pets on your own Traccar server, excursions, a live trail, Find Pet, and more, none of which Traccar's own UI gives you.">
+<meta name="description" content="LibrePaw is a free, open source iOS and Android app built specifically for tracking pets on your own Traccar server, an excursions calendar, statistics, battery estimates, Find Pet, and more, none of which Traccar's own UI gives you.">
 <link rel="icon" href="assets/app-icon.png">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -55,7 +55,7 @@
       </div>
 
       <div class="hero-shots">
-        <img class="hero-shot" src="assets/screenshots/trail.jpg" alt="LibrePaw's excursion detail screen, showing a pet's walking route across a Berlin park along with its distance, duration, and average speed">
+        <img class="hero-shot" src="assets/screenshots/trail.jpg" alt="LibrePaw's excursion detail screen, showing a pet's walking route across Tempelhofer Feld in Berlin along with its distance, duration, and average speed">
       </div>
     </div>
   </section>
@@ -74,11 +74,30 @@
       </div>
 
       <div class="feature-row feature-row-reverse">
-        <img class="feature-shot" src="assets/screenshots/excursions.jpg" alt="LibrePaw's excursions list, showing trips with duration and distance">
+        <img class="feature-shot" src="assets/screenshots/excursions.jpg" alt="LibrePaw's excursions calendar, a month of days shaded by how far the pet walked, each with its distance and a dot per walk">
         <div class="feature-copy">
           <svg class="feature-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 19c3-6 2-9 5-9s1 5 4 5 2-6 5-6"/></svg>
           <h3>Excursions &amp; Trail</h3>
           <p>Set a home location and LibrePaw quietly logs every trip away and back, distance, duration, and the exact route, drawn right on the map, so you can finally see where an outdoor cat actually goes on their rounds, not just that they made it home.</p>
+          <p>All of it in a calendar: a month at a glance, a week of days laid out hour by hour, or a single day's timeline, one tap from any walk's route.</p>
+        </div>
+      </div>
+
+      <div class="feature-row">
+        <img class="feature-shot" src="assets/screenshots/statistics.jpg" alt="LibrePaw's statistics screen, with charts of the distance and time away per day and the weekly trend">
+        <div class="feature-copy">
+          <svg class="feature-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 20V10m6 10V4m6 16v-7m4 7H3"/></svg>
+          <h3>Statistics</h3>
+          <p>How far, how long, and how often, day by day and week by week. An activity calendar, the busiest weekdays, when walks usually start, and records like the longest streak, for the last week, month, quarter or everything on record.</p>
+        </div>
+      </div>
+
+      <div class="feature-row feature-row-reverse">
+        <img class="feature-shot" src="assets/screenshots/battery.jpg" alt="LibrePaw's battery chart, the tracker's charge over two weeks, with how many hours out and about it has left">
+        <div class="feature-copy">
+          <svg class="feature-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="7" width="16" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" d="M21.5 10.5v3M6.5 10.5v3m3.5-3v3"/></svg>
+          <h3>Battery that tells you how long it lasts</h3>
+          <p>Many trackers, the MT710 included, only report their battery voltage. LibrePaw learns your tracker's own battery curve from its history and shows the charge level, plus how many hours out and about it has left, so the tracker doesn't die halfway through a walk.</p>
         </div>
       </div>
 
@@ -92,7 +111,7 @@
       </div>
 
       <div class="feature-row feature-row-reverse">
-        <img class="feature-shot" src="assets/screenshots/pet-detail.jpg" alt="LibrePaw's pet detail screen, with a Share Buddy action">
+        <img class="feature-shot" src="assets/screenshots/pet-detail.jpg" alt="LibrePaw's pet detail screen, with the tracker's battery level and a Share Buddy action">
         <div class="feature-copy">
           <svg class="feature-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3 4 7v5c0 4.5 3.2 7.8 8 9 4.8-1.2 8-4.5 8-9V7l-8-4Z"/></svg>
           <h3>Household sharing</h3>
@@ -139,8 +158,8 @@
         <p class="about-license">
           Found a bug, or have a feature you'd like to see? Open an issue
           on <a href="https://github.com/alkor200/LibrePaw/issues">GitHub</a>,
-          pull requests are welcome too. Source available under the MIT
-          License.
+          pull requests are welcome too. Source available under the GNU
+          GPLv3.
         </p>
       </div>
       <img class="about-shot" src="assets/screenshots/login.jpg" alt="LibrePaw's login screen, signing in with a Traccar account">
