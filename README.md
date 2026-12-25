@@ -10,6 +10,7 @@ Static HTML/CSS, no build step. Screenshots in `assets/screenshots/` come straig
 - Swap the two "Buy me a coffee" links (`href="#"`) in `index.html` for the real Buy Me a Coffee page URL.
 - Swap the "Printables" link (`href="#"`, in the Hardware section) for the real Printables listing once the TPU mount STL is uploaded.
 - Update the GitHub links if the repository is ever renamed.
+- Add Google Play and F-Droid links for Android once those releases are out (hero buttons and the "iOS and Android" card both say they're in the making).
 
 ## Viewing locally
 
