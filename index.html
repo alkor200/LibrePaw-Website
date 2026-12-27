@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LibrePaw: a native app frontend for Traccar pet tracking</title>
-<meta name="description" content="LibrePaw is a free, open source iOS and Android app built specifically for tracking pets on your own Traccar server, an excursions calendar, statistics, battery estimates, Find Pet, and more, none of which Traccar's own UI gives you.">
+<title>LibrePaw, a pet tracking app for Traccar</title>
+<meta name="description" content="Free, open source iOS and Android app for tracking your pets with your own Traccar server: live map, walks, statistics and Find Pet.">
 <link rel="icon" href="assets/app-icon.png">
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -33,15 +33,14 @@
   <section class="hero">
     <div class="wrap hero-inner">
       <div class="hero-copy">
-        <p class="eyebrow">A Traccar client, built for pets</p>
-        <h1>You already run Traccar. It just never had a good app for your pets.</h1>
+        <p class="eyebrow">Pet tracking for Traccar</p>
+        <h1>A Traccar app for cats and dogs</h1>
         <p class="hero-lede">
-          <a href="https://www.traccar.org/">Traccar</a> is a great
-          self-hosted tracking platform, but its own web UI and generic
-          client apps are built for fleets, not for a dog that jumps the
-          fence or a cat that slips out the door. LibrePaw is a free,
-          native app for iOS and Android built specifically for pets, on
-          top of the Traccar server you already have.
+          <a href="https://www.traccar.org/">Traccar</a> is a self-hosted
+          GPS tracking platform. Its web interface and apps are made for
+          vehicle fleets. LibrePaw is a free, open source app for iOS and
+          Android that shows your pets' positions, walks and statistics
+          from the Traccar server you already run.
         </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://apps.apple.com/app/librepaw/id6843293984">iOS on the App Store</a>
@@ -51,8 +50,8 @@
             Buy me a coffee
           </a>
         </div>
-        <p class="hero-footnote">Android is on GitHub for now, Google Play and F-Droid releases are in the making.</p>
-        <p class="hero-footnote">Point it at your own Traccar server and sign in. No account with us, because there is no "us" to have one with.</p>
+        <p class="hero-footnote">Android is on GitHub for now, Google Play and F-Droid are coming.</p>
+        <p class="hero-footnote">Sign in with your Traccar server address and account. There is no separate LibrePaw account.</p>
       </div>
 
       <div class="hero-shots">
@@ -63,14 +62,14 @@
 
   <section id="features" class="features">
     <div class="wrap">
-      <h2>Everything Traccar's own UI leaves out for pets</h2>
+      <h2>Features</h2>
 
       <div class="feature-row">
-        <img class="feature-shot" src="assets/screenshots/map.jpg" alt="LibrePaw's live map, showing a pet's position in a Berlin park">
+        <img class="feature-shot" src="assets/screenshots/map.jpg" alt="LibrePaw's map with the list of pets in a panel below">
         <div class="feature-copy">
           <svg class="feature-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-7-5.5-7-11a7 7 0 0 1 14 0c0 5.5-7 11-7 11Z"/><circle cx="12" cy="10" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
           <h3>Live map</h3>
-          <p>Every pet's last known position at a glance, their own photo right on the pin, plus your own location for scale, no fleet-management clutter.</p>
+          <p>All your pets on one map, each with its photo. Tap a pet to see where it is, how far away, and whether it's out on a walk right now.</p>
         </div>
       </div>
 
@@ -79,8 +78,7 @@
         <div class="feature-copy">
           <svg class="feature-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 19c3-6 2-9 5-9s1 5 4 5 2-6 5-6"/></svg>
           <h3>Excursions &amp; Trail</h3>
-          <p>Set a home location and LibrePaw quietly logs every trip away and back, distance, duration, and the exact route, drawn right on the map, so you can finally see where an outdoor cat actually goes on their rounds, not just that they made it home.</p>
-          <p>All of it in a calendar: a month at a glance, a week of days laid out hour by hour, or a single day's timeline, one tap from any walk's route.</p>
+          <p>Set a home, and LibrePaw records every time your pet leaves and comes back: distance, duration and the route on a map. The calendar shows a month, a week or a single day.</p>
         </div>
       </div>
 
@@ -89,7 +87,7 @@
         <div class="feature-copy">
           <svg class="feature-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M4 20V10m6 10V4m6 16v-7m4 7H3"/></svg>
           <h3>Statistics</h3>
-          <p>How far, how long, and how often, day by day and week by week. An activity calendar, the busiest weekdays, when walks usually start, and records like the longest streak, for the last week, month, quarter or everything on record.</p>
+          <p>Distance, time away and number of walks per day and week, the busiest weekdays, when walks usually start, and the longest streak.</p>
         </div>
       </div>
 
@@ -98,16 +96,16 @@
         <div class="feature-copy">
           <svg class="feature-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3v3m0 12v3M3 12h3m12 0h3M7 7l-2-2m14 2 2-2M7 17l-2 2m14-2 2 2"/><circle cx="12" cy="12" r="3.4" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
           <h3>Find Pet</h3>
-          <p>An AirTag-style compass arrow and live distance reading, no extra hardware, no separate app, just point your phone and walk.</p>
+          <p>A compass arrow and the distance to your pet, the way you'd find an AirTag.</p>
         </div>
       </div>
 
       <div class="feature-row feature-row-reverse">
-        <img class="feature-shot" src="assets/screenshots/pet-detail.jpg" alt="LibrePaw's pet detail screen, with the tracker's battery level and a Share Buddy action">
+        <img class="feature-shot" src="assets/screenshots/pet-detail.jpg" alt="A pet's detail in LibrePaw: battery, location, Find and Directions, and links to its walks and statistics">
         <div class="feature-copy">
           <svg class="feature-icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M12 3 4 7v5c0 4.5 3.2 7.8 8 9 4.8-1.2 8-4.5 8-9V7l-8-4Z"/></svg>
           <h3>Household sharing</h3>
-          <p>An admin account can share a pet with the rest of the household by email, right from the app, everyone sees the same live position and history.</p>
+          <p>Admins can share a pet with other Traccar accounts by email. Everyone then sees the same position and history.</p>
         </div>
       </div>
 
@@ -118,13 +116,12 @@
     <div class="wrap hardware-inner">
       <div class="hardware-card">
         <h3>Which tracker to buy</h3>
-        <p>LibrePaw works with any Traccar-supported GPS tracker, but the <strong><a href="https://www.mictrack.com/products/mt710/">Mictrack MT710</a></strong> is what this project is built and tested against: small enough for a collar, a battery that actually lasts, and a reporting interval that works well with the excursion and trail logging above.</p>
-        <p>Want a lower profile on the collar? A more compact replacement mount for the MT710, printable in flexible TPU, is up for download on <a href="https://www.printables.com/model/1907699-mictrack-mt710-collar-case">Printables</a>.</p>
+        <p>LibrePaw works with any tracker Traccar supports. I develop and test it with the <strong><a href="https://www.mictrack.com/products/mt710/">Mictrack MT710</a></strong>: small enough for a collar, with good battery life and a reporting interval that suits the walk logging.</p>
+        <p>There's also a slimmer MT710 mount to print in TPU, on <a href="https://www.printables.com/model/1907699-mictrack-mt710-collar-case">Printables</a>.</p>
       </div>
       <div class="hardware-card">
         <h3>iOS and Android</h3>
-        <p>LibrePaw is a free, native app on both platforms, developed as two independent, open source projects.</p>
-        <p>The iOS app is on the <a href="https://apps.apple.com/app/librepaw/id6843293984">App Store</a>, its source on <a href="https://github.com/alkor200/LibrePaw">GitHub</a>. The Android app is currently only available on <a href="https://github.com/alkor200/LibrePaw-Android">GitHub</a>, releases on Google Play and F-Droid are in the making.</p>
+        <p>Two separate open source apps. iOS is on the <a href="https://apps.apple.com/app/librepaw/id6843293984">App Store</a>, source on <a href="https://github.com/alkor200/LibrePaw">GitHub</a>. Android is on <a href="https://github.com/alkor200/LibrePaw-Android">GitHub</a> for now, Google Play and F-Droid are coming.</p>
       </div>
     </div>
   </section>
@@ -132,27 +129,18 @@
   <section id="about" class="about">
     <div class="wrap about-inner">
       <div class="about-copy">
-        <h2>Still just Traccar underneath</h2>
+        <h2>How it works</h2>
         <p>
-          LibrePaw doesn't run a backend, store your pets' positions, or ask
-          you to sign up for anything. It's a native client, for iOS and
-          Android, for <a href="https://www.traccar.org/">Traccar</a>, the open source,
-          self-hostable GPS platform that already supports hundreds of
-          cheap GPS trackers. Point LibrePaw at your own Traccar server
-          and every home, excursion, and photo it shows you is a plain
-          Traccar geofence or device attribute, visible in Traccar's own
-          web UI too if you ever want to check.
-        </p>
-        <p>
-          No subscription. No app-maker sitting between you and your pet's
-          location. If you ever want to leave, your data was never
-          anywhere but your own server to begin with.
+          LibrePaw has no server of its own and no account. It talks
+          directly to your <a href="https://www.traccar.org/">Traccar</a>
+          server. Homes are Traccar geofences and photos are device
+          attributes, so everything is also visible in Traccar's web
+          interface. If you stop using LibrePaw, nothing is lost.
         </p>
         <p class="about-license">
-          Found a bug, or have a feature you'd like to see? Open an issue
-          on <a href="https://github.com/alkor200/LibrePaw/issues">GitHub</a>,
-          pull requests are welcome too. Source available under the GNU
-          GPLv3.
+          Bugs and feature requests go to
+          <a href="https://github.com/alkor200/LibrePaw/issues">GitHub issues</a>,
+          pull requests are welcome. Licensed under GPLv3.
         </p>
       </div>
       <img class="about-shot" src="assets/screenshots/login.jpg" alt="LibrePaw's login screen, signing in with a Traccar account">
@@ -161,11 +149,10 @@
 
   <section class="support">
     <div class="wrap support-inner">
-      <h2>Free, and will stay that way</h2>
+      <h2>Support</h2>
       <p>
-        LibrePaw costs nothing and always will. If it's useful to you and
-        you'd like to say thanks, a coffee is always appreciated, but
-        never expected.
+        LibrePaw is free. If you'd like to support it, you can buy me a
+        coffee.
       </p>
       <a class="btn btn-coffee btn-large" href="https://buymeacoffee.com/librepaw" aria-label="Buy me a coffee">
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 9h15a3 3 0 0 1 0 6h-1.17A6 6 0 0 1 11 19H8a6 6 0 0 1-6-6V9Zm2 2v2a4 4 0 0 0 4 4h3a4 4 0 0 0 4-4v-2H5Zm13 1v2a5 5 0 0 1-2.78 4.47A3 3 0 0 0 19 15.5V11h-1ZM7 3c0 1-1 1.2-1 2.3S7 6.6 7 7.6m4-4.6c0 1-1 1.2-1 2.3S11 6.6 11 7.6"/></svg>
